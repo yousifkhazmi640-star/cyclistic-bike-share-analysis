@@ -20,7 +20,7 @@ Analyzed **137,787 real bike share rides** to find behavioral differences betwee
 
 ## Key Findings
 
-**Casual riders ride longer, members ride more often.**
+**Casual riders take longer trips than members.**
 
 * Casual riders average **18 minutes** per ride
 * Annual members average **12.7 minutes** per ride
@@ -40,11 +40,11 @@ Total rides by day across 137,787 rides:
 
 Midweek carries peak volume. Day 3 alone accounts for 19% of all rides, more than double the lowest day.
 
-**What this means:** the two groups are not using the same product. Members use Cyclistic as commuter infrastructure, short trips, high frequency. Casual riders use it as recreation, longer trips, lower frequency. A single marketing message will not reach both.
+**What this may mean:** the trip lengths suggest members ride more for commuting and casual riders more for recreation. The day of week counts cover all riders together, so splitting them by rider type is the next step to test this.
 
 ## Business Recommendations
 
-1. **Target casual riders on the days they actually ride.** Marketing spend concentrated on peak volume days puts the message in front of casual riders while they are already using the product, not days later in an email.
+1. **Find the days casual riders actually ride, then market on those days.** The current totals combine both groups, so split ride counts by rider type before choosing where to spend.
 
 2. **Sell the membership on cost, not convenience.** Casual riders take longer rides, which means they pay more per trip under pay-as-you-go pricing. The pitch writes itself: show a casual rider what their last 10 rides would have cost on a membership. That is a number, not a slogan.
 
@@ -66,7 +66,7 @@ Midweek carries peak volume. Day 3 alone accounts for 19% of all rides, more tha
 
 ## Dataset
 
-Divvy trip data (Chicago), 12 months of public bike share records, 137,787 rides after cleaning.
+Public Divvy trip data (Chicago), 137,787 rides after cleaning.
 
 ## Next Steps
 
@@ -76,5 +76,5 @@ Divvy trip data (Chicago), 12 months of public bike share records, 137,787 rides
 
 ## Author
 
-**Yousif Khazmi** | Data Analyst
+**Yousif Khazmi** | Finance Student, St. Clair College
 Google Data Analytics Professional Certificate (Credential ID: OX1IO1AQAGRY)
